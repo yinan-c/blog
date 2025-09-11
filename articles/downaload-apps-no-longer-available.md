@@ -20,8 +20,10 @@ iOS 备份并不像时间机器一样全盘备份，而是保存了应用的 iTu
 
 此时如果你仍有旧设备或者其他​**同 Apple ID**​ 的设备上仍然保留有这个应用，那么就可以从旧设备中中导出IPA，并以 Imazing 将其安装在新设备上。具体步骤可以见[这个帖子](https://www.reddit.com/r/dropmix/comments/17ozp55/comment/k8327is)。如果你没有保存本地应用，那只能和这些应用说拜拜了，虽然大概率这个 App 也会是你不再需要的。
 
-但是以防万一，如果对你来说重要的 App 可能甚至已经从 App Store 下架，那么最保险的方式便是进入设置关闭 Offload Unused Apps （Settings -> Apps -> App Store -> Offload Unused Apps），并且尽可能在换机前保留旧手机上的应用、或者使用 iMazing 等应用做个全局备份。如果你比较随缘，并不在意本地应用被删除 Offload，那么打开这个功能也无妨，当换机来临时，被下架的应用自然会被 Offload。
+但是以防万一，如果对你来说重要的 App 可能甚至已经从 App Store 下架，那么最保险的方式便是进入设置关闭 Offload Unused Apps （Settings -> Apps -> App Store -> Offload Unused Apps），并且尽可能在换机前保留旧手机上的应用、或者使用 iMazing 等应用做个全局备份。这样即使发现恢复后的新手机上应用被双下架时，也可以通过 IPA 安装。
+
+如果你比较随缘，并不在意本地应用被删除 Offload，那么打开这个功能也无妨，当换机来临时，被下架的应用自然会被 Offload。
 
 最后岔开个话题，在我闲来无事翻看 2012 年在 iPod Touch 上下载的旧应用，发现这些应用即使下架了这么久，[Appraven](https://appraven.net) 仍然可以看到当年的 App Store 截图和信息，比如以下这个。
 
-![IMG_0508.PNG](attachments/IMG_0508.PNG)
+![IMG_0508.PNG](../output/pics/IMG_0508.png)
