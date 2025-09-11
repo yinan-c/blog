@@ -26,4 +26,4 @@ iOS 备份并不像时间机器一样全盘备份，而是保存了应用的 iTu
 
 最后岔开个话题，在我闲来无事翻看 2012 年在 iPod Touch 上下载的旧应用，发现这些应用即使下架了这么久，[Appraven](https://appraven.net) 仍然可以看到当年的 App Store 截图和信息，比如以下这个。
 
-![IMG_0508.PNG](../output/pics/IMG_0508.png)
+![a picture of qq show app](../output/pics/IMG_0508.PNG)
